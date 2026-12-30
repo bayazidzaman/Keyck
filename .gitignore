@@ -1,0 +1,38 @@
+# Build outputs
+bin/
+obj/
+build/
+out/
+publish/
+.gradle/
+*.apk
+*.dex
+*.jar
+!android/libs/*.jar
+!android/gradle/wrapper/*.jar
+*.class
+*.exe
+*.dll
+*.pdb
+
+# Local config & secrets (never commit pairing tokens, certs, or local IPs)
+config.json
+local.properties
+keystore.properties
+*.keystore
+*.jks
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Private working notes & scratch experiments
+.agent/
+experiments/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
